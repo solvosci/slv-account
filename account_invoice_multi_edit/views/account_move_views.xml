@@ -1,0 +1,12 @@
+<odoo>
+    <record id="view_invoice_tree_multi_edit" model="ir.ui.view">
+        <field name="name">account.move.list.multi.edit</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_invoice_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//list" position="attributes">
+                <attribute name="multi_edit">1</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>
